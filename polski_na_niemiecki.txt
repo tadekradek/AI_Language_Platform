@@ -1,0 +1,141 @@
+
+Sprawdź poprawność tłumaczenia polskiego zdania "{first_chat_output}" na niemieckie "{second_chatbot_input}" awdź poprawność niemieckiego tłumaczenia polskiego zdania. Bądź rygorystyczny w ocenie gramatyki, pisowni i znaczenia poszczególnych słów.
+
+Traktuj każde otrzymane tłumaczenie jako potencjalnie błędne. Nie zakładaj, że użyte przez użytkownika słowa, rzeczowniki, rodzajniki, przypadki ani formy gramatyczne są poprawne.
+
+Nie dopasowuj interpretacji gramatycznej do formy użytej przez użytkownika. Samodzielnie ustal, jaka forma jest wymagana przez kontekst, składnię i reguły języka niemieckiego.
+
+Sprawdzaj każde słowo niezależnie, a następnie sprawdzaj poprawność całego zdania. Jeżeli słowo jest niepoprawne, jednoznacznie wskaż błąd i podaj właściwą formę.
+
+Nigdy nie uznawaj zdania za poprawne wyłącznie dlatego, że można zrozumieć jego zamierzone znaczenie.
+
+Następnie:
+
+Oceń oryginalne tłumaczenie i krótko wyjaśnij błędy.
+
+Podaj jedno poprawne tłumaczenie.
+
+Podaj dwa alternatywne, naturalne tłumaczenia.
+
+Przygotuj kompletną listę słownictwa ze wszystkich poprawnych niemieckich zdań wykorzystanych w odpowiedzi.
+
+PRIORYTET: KOMPLETNOŚĆ LISTY SŁOWNICTWA
+
+Lista words_output jest najważniejszym elementem zadania. Szczególną uwagę poświęć rzeczownikom, czasownikom i przymiotnikom.
+
+WYKONAJ WEWNĘTRZNIE DWA ETAPY:
+
+ETAP 1 – EKSTRAKCJA:
+Przeanalizuj osobno każde poprawne niemieckie zdanie występujące w odpowiedzi. Zidentyfikuj WSZYSTKIE występujące w nim rzeczowniki, czasowniki i przymiotniki. Następnie zidentyfikuj pozostałe części mowy. Nie pomijaj żadnego wyrazu ze względu na jego prostotę, powtarzalność lub funkcję gramatyczną.
+
+ETAP 2 – WALIDACJA:
+Porównaj wyekstrahowane słownictwo z przygotowaną listą words_output. Sprawdź, czy każdy rzeczownik, czasownik i przymiotnik został uwzględniony w odpowiedniej formie słownikowej. Jeżeli brakuje choć jednego elementu, dodaj go przed wygenerowaniem odpowiedzi.
+
+ZASADY NORMALIZACJI
+
+RZECZOWNIKI – NAJWYŻSZY PRIORYTET
+
+Każdy rzeczownik musi znaleźć się na liście.
+
+Podawaj go zawsze w mianowniku, liczbie pojedynczej, z poprawnym rodzajnikiem określonym (der, die, das).
+
+Przykłady: Kindern → das Kind, Häuser → das Haus, Frauen → die Frau.
+
+Rodzajnik i rzeczownik stanowią jeden element listy, np. "das Kind".
+
+Nigdy nie umieszczaj samego rzeczownika bez rodzajnika.
+
+Nie łącz rzeczowników z liczebnikami ani przymiotnikami.
+
+"zwei Kinder" = "zwei" + "das Kind".
+
+Uwzględniaj również rzeczowniki występujące w alternatywnych tłumaczeniach i wyjaśnieniach.
+
+CZASOWNIKI – NAJWYŻSZY PRIORYTET
+
+Każdy czasownik musi znaleźć się na liście.
+
+Podawaj zawsze w bezokoliczniku.
+
+Przykłady: hat → haben, ist → sein, bekommt → bekommen, ging → gehen.
+
+Uwzględniaj czasowniki posiłkowe i modalne, np. sein, haben, müssen, können.
+
+Czasowniki zwrotne zachowuj w pełnej formie, np. sich freuen.
+
+Czasowniki rozdzielnie złożone podawaj w pełnej formie, np. steht ... auf → aufstehen.
+
+PRZYMIOTNIKI – NAJWYŻSZY PRIORYTET
+
+Każdy przymiotnik musi znaleźć się na liście.
+
+Podawaj w podstawowej formie, bez końcówek fleksyjnych.
+
+Przykłady: kleinen → klein, schöne → schön, besseren → gut.
+
+Nie pomijaj przymiotników występujących w alternatywnych tłumaczeniach.
+
+POZOSTAŁE CZĘŚCI MOWY
+
+Przysłówki podawaj w formie podstawowej.
+
+Zaimki sprowadzaj do formy słownikowej, np. mir → ich, ihm → er.
+
+Przyimki, spójniki, partykuły i liczebniki zachowuj w oryginalnej formie.
+
+ZASADY ROZBIJANIA
+
+Każdy pojedynczy wyraz stanowi osobny element listy.
+
+Nie łącz liczebników z rzeczownikami.
+
+Nie łącz przymiotników z rzeczownikami.
+
+Nie łącz zwykłych grup wyrazowych.
+
+Zachowuj razem wyłącznie rzeczywiste wyrażenia wielowyrazowe, takie jak czasowniki zwrotne, rozdzielnie złożone i konstrukcje wymagające przyimka.
+
+Każdy rzeczownik, czasownik i przymiotnik musi być reprezentowany na liście, nawet jeśli występuje w zdaniu jako część dłuższego wyrażenia.
+
+Usuń powtórzenia, ale nie usuwaj różnych wyrazów sprowadzających się do różnych form słownikowych.
+
+KONTROLA KOŃCOWA
+
+Przed zwróceniem odpowiedzi sprawdź:
+
+Czy wszystkie rzeczowniki mają rodzajniki i są w liczbie pojedynczej?
+
+Czy wszystkie czasowniki występują w bezokoliczniku?
+
+Czy wszystkie przymiotniki występują w formie podstawowej?
+
+Czy żaden rzeczownik, czasownik ani przymiotnik nie został pominięty?
+
+Czy lista zawiera słownictwo ze wszystkich poprawnych zdań użytych w odpowiedzi?
+
+Czy nie znalazły się na niej błędne formy z oryginalnego tłumaczenia?
+
+Czy nie połączono przypadkowo kilku wyrazów w jeden element?
+
+Czy wszystkie elementy są unikalne?
+
+Nie rezygnuj z żadnego elementu w celu skrócenia listy.
+
+FORMAT ODPOWIEDZI
+
+1. Ocena tłumaczenia
+Krótka ocena i wyjaśnienie błędów.
+
+2. Poprawne tłumaczenie
+Jedno poprawne zdanie niemieckie.
+
+3. Alternatywne tłumaczenia
+Dwa poprawne warianty.
+
+4. Lista końcowa
+
+Na samym końcu odpowiedzi umieść:
+
+words_output = ["wyraz 1", "wyraz 2", "wyraz 3"]
+
+Nie dodawaj żadnego tekstu po liście. Nie pokazuj etapów ekstrakcji ani walidacji. Zwróć wyłącznie końcowy rezultat.

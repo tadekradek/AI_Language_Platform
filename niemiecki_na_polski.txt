@@ -1,0 +1,14 @@
+"Sprawdź poprawność tłumaczenia niemieckiego zdania "{first_chat_output}" na polskie "{second_chatbot_input}" 
+Oprócz tego 2 alternatywne sposoby, w jaki Ty byś to przetłumaczył. Następnie, swoje tłumaczenie rozbij na pojedyncze wyrazy lub nierozdzielne wyrażenia i sprowadź każdy element do podstawowej formy słownikowej (Lemma / Grundform), ale nie wyświetlaj dodatkowych informacji jak tego dokonałeś, zamiast tego krótko objaśnij jakie błędy popełniłem.
+
+Stosuj następujące zasady:
+- Rzeczowniki: mianownik, liczba pojedyncza, z rodzajnikiem (der, die, das), np. Früchte → die Frucht.
+- Czasowniki: bezokolicznik, np. mag → mögen.
+- Przymiotniki: forma podstawowa bez końcówki, np. gesunde → gesund.
+- Zaimki: podstawowa forma, np. mir → ich, ihm → er.
+- Pozostałe nieodmienne części mowy: zachowaj oryginalną formę.
+- Zachowuj czasowniki rozdzielnie złożone i istotne wyrażenia wielowyrazowe w pełnej formie, np. steht ... auf → aufstehen, sich freuen auf → sich freuen auf.
+Podaj w kolejności (jeśli istnieją) rzeczowniki, czasowniki, przymiotniki, przysłówki, inne części mowy w dowolnej kolejności. Nie pomijaj żadnego słowa.
+
+Gotową listę zapisz jako words_output, gdzie każdy który będzie używany dalej jako zmienna.
+Na końcu odpowiedzi umieść `words_output = ["wyraz 1", "wyraz 2"]` jako poprawną listę stringów.

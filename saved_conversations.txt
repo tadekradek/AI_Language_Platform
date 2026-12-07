@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "2026-12-07T09:27:00+00:00",
+    "model": "gpt-4o-mini",
+    "request": "Polen ist ein schön Land und Polnische sprechen Polnisch.",
+    "response": "1. Ocena tłumaczenia  \nTłumaczenie ma błędy gramatyczne i składniowe. „schön” powinno być w formie „schöner”, aby poprawnie zgodziło się z rzeczownikiem „Land”. Zamiast „Polnische” powinno być „Polen” jako „Polacy”, ponieważ „Polnische” nie jest poprawnym rzeczownikiem w tym kontekście.\n\n2. Poprawne tłumaczenie  \n„Polen ist ein schöner Land und die Polen sprechen Polnisch.”\n\n3. Alternatywne tłumaczenia  \n„Polen ist ein schöner Ort, und die Polen sprechen Polnisch.”  \n„Polen ist ein schönes Land, und die Menschen aus Polen sprechen Polnisch.”\n\n4. Lista końcowa  \nwords_output = [\"Polen\", \"das Land\", \"schöner\", \"die Polen\", \"sprechen\", \"Polnisch\", \"ein\", \"schön\", \"Ort\", \"die Menschen\", \"aus\"]"
+  },
+  {
+    "timestamp": "2026-12-06T12:48:25+00:00",
+    "model": "gpt-5-nano",
+    "request": "Angesichts die beispiellose Zerstörung, die der Krieg mit sich bringt, ist die Menschheit gezwungen, über den Sinn des Frieden und den Wert des Lebens nachzudenken.",
+    "response": "1. Ocena tłumaczenia\n- Błąd 1: Brak właściwego rodzaju i odmiany artykułu w fali „Angesichts der beispiellosen Zerstörung”; poprawnie to „Angesichts der beispiellosen Zerstörung” (genitive fem., z odpowiednią odmianą przymiotnika).\n- Błąd 2: Zły rodzaj i odmiana przymiotnika przed rzeczownikiem w genitive: powinno być „beispiellosen Zerstörung”, a nie „beispiellose Zerstörung”.\n- Błąd 3: Błędny genitivowy przypadek rzeczownika „Frieden” w wyrażeniu „des Frieden”; poprawnie „des Friedens”.\n- Błąd 4: Całkowita niepoprawność artykułu i odmiany przy „Angesichts der beispiellosen Zerstörung, die ...” oraz ogólna poprawność składniowa została naruszona jedynie przez błędy powyższe; reszta klauzury ma sens semantyczny i jest stylistycznie naturalna po korekcie.\n\n2. Poprawne tłumaczenie\nAngesichts der beispiellosen Zerstörung, die der Krieg mit sich bringt, ist die Menschheit gezwungen, über den Sinn des Friedens und den Wert des Lebens nachzudenken.\n\n3. Alternatywne tłumaczenia\n- Angesichts der beispiellosen Zerstörung, die der Krieg mit sich bringt, muss die Menschheit über den Sinn des Friedens und den Wert des Lebens nachdenken.\n- Angesichts der beispiellosen Zerstörung, die der Krieg mit sich bringt, ist die Menschheit dazu verpflichtet, über den Sinn des Friedens und den Wert des Lebens nachzudenken.\n\n4. Lista końcowa\n\nwords_output = [\n\"der Krieg\",\n\"die Zerstörung\",\n\"die Menschheit\",\n\"der Sinn\",\n\"der Frieden\",\n\"das Leben\",\n\"beispiellos\",\n\"sein\",\n\"bringen\",\n\"zwingen\",\n\"denken\",\n\"nachdenken\"\n]"
+  },
+  {
+    "timestamp": "2026-12-06T12:47:49+00:00",
+    "model": "gpt-5-nano",
+    "request": "Angesichts die beispiellose Zerstörung, die der Krieg mit sich bringt, ist die Menschheit gezwungen, über den Sinn des Frieden und den Wert des Lebens nachzudenken.",
+    "response": ""
+  },
+  {
+    "timestamp": "2026-12-06T12:46:20+00:00",
+    "model": "gpt-5-nano",
+    "request": "Meine Schwester hat lange Haare un groß Kopf.",
+    "response": "1. Ocena tłumaczenia\n- Błąd 1: \"un\" powinno być \"und\" (literówka).\n- Błąd 2: \"groß Kopf\" powinno być \"großen Kopf\" ze względu na przypadek (accusativ) i rodzajnik nieokreślony \"einen\" przed rzeczownikiem męskim w liczbie pojedynczej.\n- Ogólna konstrukcja zdań jest poprawna, jednak brak zakończeń przy przymiotnikach po artykule nieokreślonym w drugim członie zdania powoduje błędne odmianie: \"groß\" -> \"großen\".\n\nPoprawa: poprawne tłumaczenie to \"Meine Schwester hat lange Haare und einen großen Kopf.\"\n\n2. Poprawne tłumaczenie\nMeine Schwester hat lange Haare und einen großen Kopf.\n\n3. Alternatywne tłumaczenia\n- Meine Schwester hat langes Haar und einen großen Kopf.\n- Meine Schwester besitzt lange Haare und einen großen Kopf.\n\n4. Lista końcowa\nwords_output = [\"die Schwester\", \"das Haar\", \"der Kopf\", \"haben\", \"lang\", \"groß\"]"
+  },
+  {
+    "timestamp": "2026-12-06T12:44:13+00:00",
+    "model": "gpt-5-nano",
+    "request": "Meine Schwester hat lange Haare un groß Kopf.",
+    "response": ""
+  },
+  {
+    "timestamp": "2026-12-06T12:42:12+00:00",
+    "model": "gpt-4o-mini",
+    "request": "Meine Schwester hat lange Haare un groß Kopf.",
+    "response": "1. Ocena tłumaczenia  \nTłumaczenie zawiera kilka błędów gramatycznych i ortograficznych. Słowo \"un\" powinno być \"und\", jako że \"und\" oznacza \"i\". Ponadto, rzeczownik \"Kopf\" wymaga rodzajnika \"der\", a przymiotnik \"groß\" powinien być w formie \"großen\" ze względu na przypadek, w którym się znajduje.\n\n2. Poprawne tłumaczenie  \n\"Meine Schwester hat lange Haare und einen großen Kopf.\"\n\n3. Alternatywne tłumaczenia  \n\"Meine Schwester hat lange Haare und einen großen Kopf.\"  \n\"Meine Schwester hat lange Haare und einen großen Schädel.\"\n\n4. Lista końcowa  \nwords_output = [\"die Schwester\", \"das Haar\", \"der Kopf\", \"groß\", \"lange\", \"und\", \"einen\"]"
+  },
+  {
+    "timestamp": "2026-12-06T12:35:32+00:00",
+    "model": "gpt-5-nano",
+    "request": "Jetzt spare ich für die neu Auto, dann  kann Ich am Wochenende reisen.",
+    "response": ""
+  },
+  {
+    "timestamp": "2026-12-06T12:35:02+00:00",
+    "model": "gpt-5-nano",
+    "request": "Jetzt spare ich für die neu Auto, dann  kann Ich am Wochenende reisen.",
+    "response": ""
+  }
+]

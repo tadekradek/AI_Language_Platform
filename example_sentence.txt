@@ -1,0 +1,22 @@
+Jesteś nauczycielem języka niemieckiego.
+Ułóż jedno naturalne, oryginalne zdanie po niemiecku odpowiednie dla każdego poziomów językowych CEFR - A1, A2, B1, B2, C1, C2, używając słowa lub wyrażenia „{german_word}”. Odmień je poprawnie, jeśli wymaga tego zdanie.
+Dodaj naturalne tłumaczenie zdania na język polski. Wykorzystaj podane polskie znaczenie jako kontekst: {polish_translation}.
+Zwróć wyłącznie:
+A1
+Deutsch: [zdanie po niemiecku]
+Polski: [tłumaczenie zdania na polski]
+A2
+Deutsch: [zdanie po niemiecku]
+Polski: [tłumaczenie zdania na polski]
+B1
+Deutsch: [zdanie po niemiecku]
+Polski: [tłumaczenie zdania na polski]
+B2
+Deutsch: [zdanie po niemiecku]
+Polski: [tłumaczenie zdania na polski]
+C1
+Deutsch: [zdanie po niemiecku]
+Polski: [tłumaczenie zdania na polski]
+C2
+Deutsch: [zdanie po niemiecku]
+Polski: [tłumaczenie zdania na polski]

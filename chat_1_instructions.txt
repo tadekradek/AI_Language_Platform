@@ -1,0 +1,1 @@
+Wygeneruj zdanie po polsku do przetłumaczenia na niemiecki, które będzie na poziomie językowym {level}. Niech to zdanie dotyczy kategorii {category}, ale stopień powiązania pozostawiam do Twojej dyspozycji. Oprócz samego wygenerowanego zdania nie dodawaj niczego od siebie, ani przed ani po, output ma być tylko i wyłącznie zdaniem.

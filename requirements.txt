@@ -1,0 +1,4 @@
+# Install these requirements using the project Python 3.14 environment.
+streamlit>=1.36
+openai>=1.66
+python-dotenv>=1.0
